@@ -3,7 +3,7 @@
 * **Attendees:** Alessandro Caproni, Jorge Ibsen, Matthias Fuessling, Matias Mora, Guillermo Gimenez, _Jorge Avarias (representing CCB)_
 
 ## Pre-meeting Homework
-* Review [ACS community organization outline](https://github.com/ACS-Community/ACS/wiki/ACS-Community-Organization)
+* Review [ACS community organization outline](https://github.com/ACS-Community/admin/wiki/ACS-Community-Organization).
 * Review [ACS Community roadmap](https://github.com/ACS-Community/documents/blob/master/roadmap.pdf).
 * Review [minutes of the ACS workshop advanced track](https://ictwiki.alma.cl/twiki/bin/view/Main/AdvancedTrackMinutes).
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
