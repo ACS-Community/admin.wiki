@@ -7,8 +7,8 @@
 * Take note of any comments to all of the above. Contact other board members in case of important questions or changes.
 
 ## Previous Action Items
-* AI Matias M.: iterate project notes and comments with the board and issue a public announcement
-* AI Matias M.: create admin sub-repo to have a read-only wiki area for certain topics, only editable by board members
+* AI Matias M.: iterate project notes and comments with the board and issue a public announcement **DONE**
+* AI Matias M.: create admin sub-repo to have a read-only wiki area for certain topics, only editable by board members **DONE**
 * AI Matthias F.: ACS Workshop advanced track comments addition
 * AI Jorge I.: add e-mail address to github profile
 * AI Jorge I.: add community training material based on past ACS Workshop courses
@@ -20,15 +20,15 @@
 * ACS Community status and update on previous action items.
 * Board Chair and Deputy Board Chair election.
 * Define community service tasks path forward
-   * Infrastructure: build farm(s) and binary distribution
+   * Infrastructure: build farm(s) and binary distribution (incl. mirrors)
    * ACS workshops/courses
    * Documentation
    * Web site
 * ACS development projects
-   * Nominate at least one high-impact project to focus resources in short term.
+   * Identify at least one high-impact project to focus resources in short term.
 * Summary:
- * Action items.
- * Tentative date and topic for next meeting.
+   * Action items.
+   * Tentative date and topic for next meeting.
 
 ## Minutes
 ...
