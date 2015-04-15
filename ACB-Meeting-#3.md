@@ -17,15 +17,18 @@
 * AI All: seek resources for high priority projects
 
 ## Agenda
-* ACS Community status and update on previews action items.
-* Define community service tasks' path forward
+* ACS Community status and update on previous action items.
+* Board Chair and Deputy Board Chair election.
+* Define community service tasks path forward
    * Infrastructure: build farm(s) and binary distribution
    * ACS workshops/courses
    * Documentation
    * Web site
+* ACS development projects
+   * Nominate at least one high-impact project to focus resources in short term.
 * Summary:
  * Action items.
- * Tentative date for next meeting.
+ * Tentative date and topic for next meeting.
 
 ## Minutes
 ...
