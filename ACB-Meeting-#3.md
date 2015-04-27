@@ -1,4 +1,4 @@
-* **Date:** _TBD_
+* **Date:** Monday, May 11th 2015, 14:00 UTC
 * **Location:** Skype
 * **Attendees:** Alessandro Caproni, Matthias Fuessling, Guillermo Gimenez, Jorge Ibsen, Matias Mora, _Jorge Avarias (as CCB Chair)_
 
