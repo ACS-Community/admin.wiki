@@ -10,7 +10,7 @@
 * AI Matias M.: iterate project notes and comments with the board and issue a public announcement **DONE**
 * AI Matias M.: create admin sub-repo to have a read-only wiki area for certain topics, only editable by board members **DONE**
 * AI Matthias F.: ACS Workshop advanced track comments addition
-* AI Jorge I.: add e-mail address to github profile
+* AI Jorge I.: add e-mail address to github profile **DONE**
 * AI Jorge I.: add community training material based on past ACS Workshop courses
 * AI Alessandro: add e-mail address to github profile
 * AI Guillermo: follow up on web page status with Jonathan; inform the board if help is needed to make progress
