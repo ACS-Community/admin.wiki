@@ -65,7 +65,8 @@
    * Matias M. proposes to identify at least one high-impact project that can be successfully completed before mid-2016 to showcase the ability of the community to produce collaborations and deliver results.
 * Next meeting: After ACS Workshop (before mid-July); to focus on community "manpower" status and feasible projects for the second semester.
 
-* **AI Jorge:** send email notification to announce list as soon as dates are fixed
+* **AI Jorge:** send new Chair announcement and ACB status to acs-community-announce (Matias M. to prepare a draft)
+* **AI Jorge:** send email notification to acs-community-announce list as soon as dates are fixed
 * **AI Matthias F.:** ACS Workshop 2014 advanced track comments addition
 * **AI Matthias F.:** gather list of projects currently being worked on by CTA (status to be reported on associated tickets)
 * **AI Alessandro:** add e-mail address to public github profile
