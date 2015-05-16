@@ -33,7 +33,7 @@
 ## Minutes
 * Review of past action items (see comments above).
 
-* Matias M. stepping down as Chair for personal availability reasons, but will remain as board member. Jorge I. unanimously named new Chair (effective at the end of this meeting), Matthias F. to remain Deputy Chair.
+* Matias M. stepping down as Chair for personal availability reasons, but will remain as board member. Jorge I. unanimously named new Chair (effective at the end of this meeting), Matthias F. to remain Deputy Chair. Office will be held until June 2016 (update during SPIE 2016 in Edinburgh).
 
 * Discussion of ongoing activities and path forward related to community services
    * Infrastructure:
